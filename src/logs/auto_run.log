@@ -1,0 +1,9 @@
+[2025-08-02 20:41:57] 🚀 Auto Pipeline Started
+[2025-08-02 20:41:57] Running download_ecmwf.py ...
+[2025-08-02 20:41:57] Error while running download_ecmwf.py
+[2025-08-02 20:41:57] python: can't open file 'D:\\RainNet\\src\\download_ecmwf.py': [Errno 2] No such file or directory
+
+[2025-08-02 20:41:57] ❌ Pipeline failed: Command '['python', 'download_ecmwf.py']' returned non-zero exit status 2.
+[2025-08-02 20:41:57] 🔚 Auto Pipeline Ended
+--------------------------------------------------
+

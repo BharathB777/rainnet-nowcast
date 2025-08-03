@@ -1,0 +1,164 @@
+[2025-08-02 20:43:11] 🚀 Auto Pipeline Started
+[2025-08-02 20:43:11] Running download_ecmwf.py ...
+[2025-08-02 20:43:13] Error while running download_ecmwf.py
+[2025-08-02 20:43:13] 2025-08-02 20:43:13,105 INFO [2024-09-26T00:00:00] Watch our [Forum](https://forum.ecmwf.int/) for Announcements, news and other discussed topics.
+Traceback (most recent call last):
+  File "D:\RainNet\download_ecmwf.py", line 94, in <module>
+    download_era5_data(target_date, output_path)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\RainNet\download_ecmwf.py", line 49, in download_era5_data
+    print(f"\U0001f30d Downloading ERA5 data for {date_str} over India...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f30d' in position 0: character maps to <undefined>
+
+[2025-08-02 20:43:13] ❌ Pipeline failed: Command '['python', 'download_ecmwf.py']' returned non-zero exit status 1.
+[2025-08-02 20:43:13] 🔚 Auto Pipeline Ended
+--------------------------------------------------
+
+[2025-08-02 20:44:20] 🚀 Auto Pipeline Started
+[2025-08-02 20:44:20] Running download_ecmwf.py ...
+[2025-08-02 20:44:20] Error while running download_ecmwf.py
+[2025-08-02 20:44:20]   File "D:\RainNet\download_ecmwf.py", line 49
+    print(f"Downloading ERA5 data for {date_str} over India...")
+                                                                ^
+IndentationError: unindent does not match any outer indentation level
+
+[2025-08-02 20:44:20] ❌ Pipeline failed: Command '['python', 'download_ecmwf.py']' returned non-zero exit status 1.
+[2025-08-02 20:44:20] 🔚 Auto Pipeline Ended
+--------------------------------------------------
+
+[2025-08-02 20:45:47] 🚀 Auto Pipeline Started
+[2025-08-02 20:45:47] Running download_ecmwf.py ...
+[2025-08-02 20:46:28] Downloading ERA5 data for 2025-07-28 over India...
+Area: [37.5, 68, 8.5, 97] (N, W, S, E)
+Variables: wind, wind, temperature, humidity, precipitation
+Saving to: data/ecmwf/era5_india_20250728.nc
+Successfully downloaded: era5_india_20250728.nc
+
+Next Steps:
+1. Check file: data/ecmwf/era5_india_20250728.nc
+2. Run: python preprocess_ecmwf.py
+3. Then: Upload to Flask app or auto-predict
+
+[2025-08-02 20:46:28] Running preprocess_ecmwf.py ...
+[2025-08-02 20:46:30] Error while running preprocess_ecmwf.py
+[2025-08-02 20:46:30] Traceback (most recent call last):
+  File "D:\RainNet\preprocess_ecmwf.py", line 53, in <module>
+    print(f"\U0001f50d Loading: {os.path.basename(input_file)}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f50d' in position 0: character maps to <undefined>
+
+[2025-08-02 20:46:30] ❌ Pipeline failed: Command '['python', 'preprocess_ecmwf.py']' returned non-zero exit status 1.
+[2025-08-02 20:46:30] 🔚 Auto Pipeline Ended
+--------------------------------------------------
+
+[2025-08-02 21:02:33] 🚀 Auto Pipeline Started
+[2025-08-02 21:02:33] Running download_ecmwf.py ...
+[2025-08-02 21:02:55] Downloading ERA5 data for 2025-07-28 over India...
+Area: [37.5, 68, 8.5, 97] (N, W, S, E)
+Variables: wind, wind, temperature, humidity, precipitation
+Saving to: data/ecmwf/era5_india_20250728.nc
+Successfully downloaded: era5_india_20250728.nc
+
+Next Steps:
+1. Check file: data/ecmwf/era5_india_20250728.nc
+2. Run: python preprocess_ecmwf.py
+3. Then: Upload to Flask app or auto-predict
+
+[2025-08-02 21:02:55] Running preprocess_ecmwf.py ...
+[2025-08-02 21:02:59] Error while running preprocess_ecmwf.py
+[2025-08-02 21:02:59] Traceback (most recent call last):
+  File "D:\RainNet\preprocess_ecmwf.py", line 82, in <module>
+    print("\U0001f504 Extracting and resizing variables...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+
+[2025-08-02 21:02:59] ❌ Pipeline failed: Command '['python', 'preprocess_ecmwf.py']' returned non-zero exit status 1.
+[2025-08-02 21:02:59] 🔚 Auto Pipeline Ended
+--------------------------------------------------
+
+[2025-08-02 21:03:24]  Auto Pipeline Started
+[2025-08-02 21:03:24] Running download_ecmwf.py ...
+[2025-08-02 21:03:45] Downloading ERA5 data for 2025-07-28 over India...
+Area: [37.5, 68, 8.5, 97] (N, W, S, E)
+Variables: wind, wind, temperature, humidity, precipitation
+Saving to: data/ecmwf/era5_india_20250728.nc
+Successfully downloaded: era5_india_20250728.nc
+
+Next Steps:
+1. Check file: data/ecmwf/era5_india_20250728.nc
+2. Run: python preprocess_ecmwf.py
+3. Then: Upload to Flask app or auto-predict
+
+[2025-08-02 21:03:45] Running preprocess_ecmwf.py ...
+[2025-08-02 21:03:48]  Loading: real_era5.nc
+ Dataset loaded.
+ Cropped to Tamil Nadu + Puducherry
+ Cleaned NetCDF saved to: D:/RainNet/data/processed/cleaned_tn.nc
+ Extracting and resizing variables...
+ Missing q, using zeros
+ Missing u10, using zeros
+ Missing v10, using zeros
+ Missing tp, using zeros
+ Preprocessing complete.
+ Final shape: (1, 6, 64, 64, 6)
+ Output saved to: D:/RainNet/data/processed/ecmwf_input.npy
+ Variables used: t2m (°C), q, u10, v10, tp (mm), dummy
+
+[2025-08-02 21:03:48] Running predict.py ...
+[2025-08-02 21:03:48] Error while running predict.py
+[2025-08-02 21:03:48] python: can't open file 'D:\\RainNet\\predict.py': [Errno 2] No such file or directory
+
+[2025-08-02 21:03:48]  Pipeline failed: Command '['python', 'predict.py']' returned non-zero exit status 2.
+[2025-08-02 21:03:48]  Auto Pipeline Ended
+--------------------------------------------------
+
+[2025-08-02 21:05:03]  Auto Pipeline Started
+[2025-08-02 21:05:03] Running download_ecmwf.py ...
+[2025-08-02 21:05:32] Downloading ERA5 data for 2025-07-28 over India...
+Area: [37.5, 68, 8.5, 97] (N, W, S, E)
+Variables: wind, wind, temperature, humidity, precipitation
+Saving to: data/ecmwf/era5_india_20250728.nc
+Successfully downloaded: era5_india_20250728.nc
+
+Next Steps:
+1. Check file: data/ecmwf/era5_india_20250728.nc
+2. Run: python preprocess_ecmwf.py
+3. Then: Upload to Flask app or auto-predict
+
+[2025-08-02 21:05:32] Running preprocess_ecmwf.py ...
+[2025-08-02 21:05:34]  Loading: real_era5.nc
+ Dataset loaded.
+ Cropped to Tamil Nadu + Puducherry
+ Cleaned NetCDF saved to: D:/RainNet/data/processed/cleaned_tn.nc
+ Extracting and resizing variables...
+ Missing q, using zeros
+ Missing u10, using zeros
+ Missing v10, using zeros
+ Missing tp, using zeros
+ Preprocessing complete.
+ Final shape: (1, 6, 64, 64, 6)
+ Output saved to: D:/RainNet/data/processed/ecmwf_input.npy
+ Variables used: t2m (°C), q, u10, v10, tp (mm), dummy
+
+[2025-08-02 21:05:34] Running predict.py ...
+[2025-08-02 21:05:38] Error while running predict.py
+[2025-08-02 21:05:38] Traceback (most recent call last):
+  File "D:\RainNet\predict.py", line 3, in <module>
+    from model.rainnet_model import RainNet  # Make sure this path is correct
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'model'
+
+[2025-08-02 21:05:38]  Pipeline failed: Command '['python', 'predict.py']' returned non-zero exit status 1.
+[2025-08-02 21:05:38]  Auto Pipeline Ended
+--------------------------------------------------
+
